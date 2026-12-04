@@ -1,0 +1,17 @@
+{
+  "name": "feishu-attachment-export",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "output": "dist",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4173 --strictPort",
+    "build": "vite build --base ./",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@lark-base-open/js-sdk": "1.0.2",
+    "@zip.js/zip.js": "2.25.1",
+    "vite": "8.3.8"
+  }
+}
